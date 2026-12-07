@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.log
+motion_jtag/impl/
+motion_jtag/*.gprj.user
+*.fs
+*.vg
+*.rpt.html
+*.rpt.txt
+*.pin.html
+*.power.html
+*.tr
+*.tr.html
